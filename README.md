@@ -137,7 +137,7 @@
 ## 📓 Activité récente
 
 <!--START_SECTION:activity-->
-- `03 déc.` ⬆️ 13 pushs sur [NotSayk/Nautila](https://github.com/NotSayk/Nautila)
+- `03 déc.` ⬆️ 25 pushs sur [NotSayk/Nautila](https://github.com/NotSayk/Nautila)
 - `02 déc.` ⬆️ 4 pushs sur [NotSayk/Nautila](https://github.com/NotSayk/Nautila)
 - `23 nov.` ⬆️ 2 pushs sur [NotSayk/FastExplorer](https://github.com/NotSayk/FastExplorer)
 - `22 nov.` ⬆️ 8 pushs sur [NotSayk/FastExplorer](https://github.com/NotSayk/FastExplorer)
