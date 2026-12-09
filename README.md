@@ -44,7 +44,7 @@ Je construis des applications web et des jeux multijoueur, que j'héberge sur [s
 |:--|:--|:--|:--|:--|
 | 169 | 158 | 0 | 7 jours | 18 |
 
-Langages : TypeScript 64,9 % · C++ 20,9 % · JavaScript 5,1 % · CSS 4,5 % · Java 2,6 % · Python 0,7 % · Autres 1,2 %
+Langages : TypeScript 65,1 % · C++ 20,4 % · JavaScript 5,6 % · CSS 4,4 % · Java 2,5 % · Python 0,7 % · Autres 1,2 %
 <!--END_SECTION:stats-->
 
 #### Activité récente
@@ -55,4 +55,7 @@ Langages : TypeScript 64,9 % · C++ 20,9 % · JavaScript 5,1 % · CSS 4,5 % · J
 - `05 déc.` 2 pushs sur [NotSayk/FastExplorer](https://github.com/NotSayk/FastExplorer)
 - `03 déc.` 33 pushs sur [NotSayk/Nautila](https://github.com/NotSayk/Nautila)
 - `02 déc.` 4 pushs sur [NotSayk/Nautila](https://github.com/NotSayk/Nautila)
+- `23 nov.` 2 pushs sur [NotSayk/FastExplorer](https://github.com/NotSayk/FastExplorer)
+- `22 nov.` 8 pushs sur [NotSayk/FastExplorer](https://github.com/NotSayk/FastExplorer)
+- `21 nov.` 1 push sur [NotSayk/FastExplorer](https://github.com/NotSayk/FastExplorer)
 <!--END_SECTION:activity-->
