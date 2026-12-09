@@ -137,14 +137,14 @@
 ## 📓 Activité récente
 
 <!--START_SECTION:activity-->
+- `08 déc.` ⬆️ 5 pushs sur [NotSayk/Nautila](https://github.com/NotSayk/Nautila)
 - `07 déc.` ⬆️ 2 pushs sur [NotSayk/Nautila](https://github.com/NotSayk/Nautila)
 - `05 déc.` ⬆️ 2 pushs sur [NotSayk/FastExplorer](https://github.com/NotSayk/FastExplorer)
 - `03 déc.` ⬆️ 33 pushs sur [NotSayk/Nautila](https://github.com/NotSayk/Nautila)
 - `02 déc.` ⬆️ 4 pushs sur [NotSayk/Nautila](https://github.com/NotSayk/Nautila)
 - `23 nov.` ⬆️ 2 pushs sur [NotSayk/FastExplorer](https://github.com/NotSayk/FastExplorer)
 - `22 nov.` ⬆️ 8 pushs sur [NotSayk/FastExplorer](https://github.com/NotSayk/FastExplorer)
-- `21 nov.` ⬆️ 12 pushs sur [NotSayk/FastExplorer](https://github.com/NotSayk/FastExplorer)
-- `20 nov.` ⬆️ 1 push sur [NotSayk/R5.07-DS-TP](https://github.com/NotSayk/R5.07-DS-TP)
+- `21 nov.` ⬆️ 1 push sur [NotSayk/FastExplorer](https://github.com/NotSayk/FastExplorer)
 <!--END_SECTION:activity-->
 
 <img src="assets/divider.svg" width="100%" alt="" />
