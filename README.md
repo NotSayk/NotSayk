@@ -1,13 +1,20 @@
 ### Samuel Ampeau
 
 Développeur web · BUT Informatique en alternance à l'IUT du Havre.
-Je développe des applications web et de bureau.
+Je développe des applications web et de bureau, actuellement en Symfony dans le secteur de la logistique.
 
 [Portfolio](https://notsayk.github.io/portfolio) · [LinkedIn](https://www.linkedin.com/in/samuel-ampeau-2b1a4a358/) · [samuel@ampeau.fr](mailto:samuel@ampeau.fr)
 
 | Basé à | Statut | Formation | Prochaine étape |
 |:--|:--|:--|:--|
-| Le Havre, France | Alternant | BUT Informatique · 3ᵉ année | École d'ingénieur · 2027 |
+| Le Havre, France | Alternant · logistique | BUT Informatique · 3ᵉ année | École d'ingénieur · 2027 |
+
+#### Expérience
+
+| | Rôle | Environnement |
+|:--|:--|:--|
+| **Alternance** | Développeur web dans la logistique (3ᵉ année de BUT) | `PHP` `Symfony` `Docker` |
+| **Stage** | Développeur WinDev | `WinDev` |
 
 #### Projets
 
@@ -35,7 +42,7 @@ Je développe des applications web et de bureau.
 
 #### Stack
 
-`JavaScript` `Java` `Python` `Flask` `PHP` `C` `SQL` `Docker` `Linux` `Git`
+`PHP` `Symfony` `JavaScript` `Java` `Python` `Flask` `C` `SQL` `WinDev` `Docker` `Linux` `Git`
 
 #### En chiffres
 
