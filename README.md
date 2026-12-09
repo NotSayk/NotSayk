@@ -44,7 +44,7 @@ Je développe des applications web et de bureau.
 |:--|:--|:--|:--|:--|
 | 169 | 158 | 0 | 7 jours | 18 |
 
-Langages : TypeScript 65,1 % · C++ 20,4 % · JavaScript 5,6 % · CSS 4,4 % · Java 2,5 % · Python 0,7 % · Autres 1,2 %
+Langages : JavaScript 39,9 % · CSS 22,8 % · Java 22,3 % · Python 6,2 % · HTML 4,8 % · Rust 1,8 % · Autres 2,1 %
 <!--END_SECTION:stats-->
 
 #### Activité récente
