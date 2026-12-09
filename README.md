@@ -1,9 +1,9 @@
 ### Samuel Ampeau
 
-Développeur web et temps réel · BUT Informatique en alternance à l'IUT du Havre.
-Je construis des applications web et des jeux multijoueur, que j'héberge sur [sayk.fr](https://sayk.fr).
+Développeur web · BUT Informatique en alternance à l'IUT du Havre.
+Je développe des applications web et de bureau.
 
-[Portfolio](https://notsayk.github.io/portfolio) · [LinkedIn](https://www.linkedin.com/in/samuel-ampeau-2b1a4a358/) · [samuel@ampeau.fr](mailto:samuel@ampeau.fr) · [MiniGamesSayk](https://github.com/MiniGamesSayk)
+[Portfolio](https://notsayk.github.io/portfolio) · [LinkedIn](https://www.linkedin.com/in/samuel-ampeau-2b1a4a358/) · [samuel@ampeau.fr](mailto:samuel@ampeau.fr)
 
 | Basé à | Statut | Formation | Prochaine étape |
 |:--|:--|:--|:--|
@@ -13,29 +13,29 @@ Je construis des applications web et des jeux multijoueur, que j'héberge sur [s
 
 | Projet | Description | Stack |
 |:--|:--|:--|
-| [Pépite Rush](https://github.com/NotSayk/goldmine) | Jeu de cartes « stop ou encore », de 2 à 6 joueurs en temps réel, bots inclus | `TypeScript` `React` `Fastify` `WebSocket` |
-| [StickyClaude](https://stickyclaude.sayk.fr) | Combat de stickmen dans le navigateur, de 2 à 8 joueurs | `TypeScript` `PixiJS` `Preact` `WebSocket` |
-| [MiniGames Sayk](https://sayk.fr) | Ma plateforme de mini-jeux en ligne, hébergée sur mon propre VPS | `Docker` `VPS` |
-| [OpenClaude](https://github.com/MiniGamesSayk/OpenClaude) | Ma version d'OpenFront.io, stratégie en temps réel (AGPL v3) | `TypeScript` |
 | [MPM Planner](https://github.com/NotSayk/MPM-Planner) | Planification MPM : dates au plus tôt / tard, marges, chemin critique | `Java` `Swing` |
 | [TonTube](https://github.com/NotSayk/TonTube) | Vidéo à la demande avec comptes utilisateurs, conteneurisée | `JavaScript` `Docker` `Apache` |
 | [MemoTools](https://github.com/NotSayk/SchemaMemoire) | Boutique d'outils pédagogiques imprimés en 3D | `HTML` `CSS` `JavaScript` |
 | [Terminal Portfolio](https://notsayk.github.io/portfolio) | Portfolio façon terminal Linux, avec autocomplétion | `HTML` `CSS` `JavaScript` |
+| [Maroquinerie Thémis & Hélène](https://github.com/NotSayk/maroquinerie) | Site vitrine avec catalogue | `HTML` `CSS` `JavaScript` |
+| [Bio Link Page](https://notsayk.github.io/bio-link-page) | Ma page de liens, thème clair / sombre | `HTML` `CSS` `JavaScript` |
 
 <details>
 <summary>Autres projets</summary>
 
 | Projet | Description | Stack |
 |:--|:--|:--|
-| [Maroquinerie Thémis & Hélène](https://github.com/NotSayk/maroquinerie) | Site vitrine avec catalogue | `HTML` `CSS` `JavaScript` |
+| [Pépite Rush](https://github.com/NotSayk/goldmine) | Jeu de cartes « stop ou encore », de 2 à 6 joueurs en temps réel, bots inclus | `TypeScript` `React` `Fastify` `WebSocket` |
+| [StickyClaude](https://stickyclaude.sayk.fr) | Combat de stickmen dans le navigateur, de 2 à 8 joueurs | `TypeScript` `PixiJS` `Preact` `WebSocket` |
+| [MiniGames Sayk](https://sayk.fr) | Ma plateforme de mini-jeux en ligne, hébergée sur mon propre VPS | `Docker` `VPS` |
+| [OpenClaude](https://github.com/MiniGamesSayk/OpenClaude) | Ma version d'OpenFront.io, stratégie en temps réel (AGPL v3) | `TypeScript` |
 | [Automatisation Vote PandakMC](https://github.com/NotSayk/automatisation-vote-pandakmc) | Extension Chrome (code privé, politique de confidentialité publique) | `JavaScript` |
-| [Bio Link Page](https://notsayk.github.io/bio-link-page) | Ma page de liens, thème clair / sombre | `HTML` `CSS` `JavaScript` |
 
 </details>
 
 #### Stack
 
-`TypeScript` `JavaScript` `React` `Node.js` `Java` `Python` `Flask` `PHP` `C` `SQL` `Docker` `Linux` `Git`
+`JavaScript` `Java` `Python` `Flask` `PHP` `C` `SQL` `Docker` `Linux` `Git`
 
 #### En chiffres
 

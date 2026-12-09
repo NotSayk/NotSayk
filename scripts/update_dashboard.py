@@ -17,8 +17,10 @@ from zoneinfo import ZoneInfo
 
 USER = "NotSayk"
 ORG = "MiniGamesSayk"
-# Repos whose code is mostly not mine (forks of big projects) are left out of the language stats.
-LANG_EXCLUDE = {"MiniGamesSayk/OpenClaude"}
+# Repos and languages left out of the language stats: code mostly not written by hand.
+LANG_EXCLUDE = {"NotSayk/goldmine"}
+LANG_EXCLUDE_OWNERS = {ORG}
+LANG_EXCLUDE_LANGS = {"TypeScript", "C++"}
 MAX_ACTIVITY = 8
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -102,9 +104,11 @@ def streaks(days):
 def languages(repos):
     totals = {}
     for r in repos:
-        if r.get("fork") or r["full_name"] in LANG_EXCLUDE:
+        if r.get("fork") or r["full_name"] in LANG_EXCLUDE or r["owner"]["login"] in LANG_EXCLUDE_OWNERS:
             continue
         for lang, size in try_api(f"repos/{r['full_name']}/languages", {}).items():
+            if lang in LANG_EXCLUDE_LANGS:
+                continue
             totals[lang] = totals.get(lang, 0) + size
     total = sum(totals.values()) or 1
     ranked = sorted(totals.items(), key=lambda kv: -kv[1])
