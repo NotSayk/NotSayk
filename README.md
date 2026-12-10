@@ -49,15 +49,15 @@ Je développe des applications web et de bureau, actuellement en Symfony dans le
 <!--START_SECTION:stats-->
 | Contributions (12 mois) | Commits | Pull requests | Plus longue série | Dépôts publics |
 |:--|:--|:--|:--|:--|
-| 169 | 158 | 0 | 7 jours | 18 |
+| 170 | 159 | 0 | 7 jours | 18 |
 
-Langages : JavaScript 42,0 % · CSS 24,0 % · Java 23,4 % · HTML 5,1 % · Rust 1,9 % · Python 1,2 % · Autres 2,2 %
+Langages : JavaScript 47,5 % · CSS 21,9 % · Java 21,2 % · HTML 4,6 % · Rust 1,7 % · Python 1,1 % · Autres 2,0 %
 <!--END_SECTION:stats-->
 
 #### Activité récente
 
 <!--START_SECTION:activity-->
-- `09 déc.` 1 push sur [NotSayk/Nautila](https://github.com/NotSayk/Nautila)
+- `09 déc.` 3 pushs sur [NotSayk/Nautila](https://github.com/NotSayk/Nautila)
 - `08 déc.` 5 pushs sur [NotSayk/Nautila](https://github.com/NotSayk/Nautila)
 - `07 déc.` 2 pushs sur [NotSayk/Nautila](https://github.com/NotSayk/Nautila)
 - `05 déc.` 2 pushs sur [NotSayk/FastExplorer](https://github.com/NotSayk/FastExplorer)
