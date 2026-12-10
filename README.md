@@ -51,18 +51,18 @@ Je développe des applications web et de bureau, actuellement en Symfony dans le
 |:--|:--|:--|:--|:--|
 | 169 | 158 | 0 | 7 jours | 18 |
 
-Langages : JavaScript 39,9 % · CSS 22,8 % · Java 22,3 % · Python 6,2 % · HTML 4,8 % · Rust 1,8 % · Autres 2,1 %
+Langages : JavaScript 42,0 % · CSS 24,0 % · Java 23,4 % · HTML 5,1 % · Rust 1,9 % · Python 1,2 % · Autres 2,2 %
 <!--END_SECTION:stats-->
 
 #### Activité récente
 
 <!--START_SECTION:activity-->
+- `09 déc.` 1 push sur [NotSayk/Nautila](https://github.com/NotSayk/Nautila)
 - `08 déc.` 5 pushs sur [NotSayk/Nautila](https://github.com/NotSayk/Nautila)
 - `07 déc.` 2 pushs sur [NotSayk/Nautila](https://github.com/NotSayk/Nautila)
 - `05 déc.` 2 pushs sur [NotSayk/FastExplorer](https://github.com/NotSayk/FastExplorer)
 - `03 déc.` 33 pushs sur [NotSayk/Nautila](https://github.com/NotSayk/Nautila)
 - `02 déc.` 4 pushs sur [NotSayk/Nautila](https://github.com/NotSayk/Nautila)
 - `23 nov.` 2 pushs sur [NotSayk/FastExplorer](https://github.com/NotSayk/FastExplorer)
-- `22 nov.` 8 pushs sur [NotSayk/FastExplorer](https://github.com/NotSayk/FastExplorer)
-- `21 nov.` 1 push sur [NotSayk/FastExplorer](https://github.com/NotSayk/FastExplorer)
+- `22 nov.` 1 push sur [NotSayk/FastExplorer](https://github.com/NotSayk/FastExplorer)
 <!--END_SECTION:activity-->
