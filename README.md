@@ -58,11 +58,11 @@ Langages : JavaScript 48,4 % · CSS 21,5 % · Java 20,8 % · HTML 4,5 % · Rust 
 
 <!--START_SECTION:activity-->
 - `11 déc.` Version [v0.6.20](https://github.com/NotSayk/Nautila/releases/tag/v0.6.20) publiée sur [NotSayk/Nautila](https://github.com/NotSayk/Nautila)
+- `11 déc.` 4 pushs sur [NotSayk/Nautila](https://github.com/NotSayk/Nautila)
 - `11 déc.` Version [v0.6.19](https://github.com/NotSayk/Nautila/releases/tag/v0.6.19) publiée sur [NotSayk/Nautila](https://github.com/NotSayk/Nautila)
-- `10 déc.` 1 push sur [NotSayk/Nautila](https://github.com/NotSayk/Nautila)
+- `10 déc.` 4 pushs sur [NotSayk/Nautila](https://github.com/NotSayk/Nautila)
 - `09 déc.` 3 pushs sur [NotSayk/Nautila](https://github.com/NotSayk/Nautila)
 - `08 déc.` 5 pushs sur [NotSayk/Nautila](https://github.com/NotSayk/Nautila)
 - `07 déc.` 2 pushs sur [NotSayk/Nautila](https://github.com/NotSayk/Nautila)
-- `05 déc.` 2 pushs sur [NotSayk/FastExplorer](https://github.com/NotSayk/FastExplorer)
-- `03 déc.` 1 push sur [NotSayk/Nautila](https://github.com/NotSayk/Nautila)
+- `05 déc.` 1 push sur [NotSayk/FastExplorer](https://github.com/NotSayk/FastExplorer)
 <!--END_SECTION:activity-->
