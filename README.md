@@ -49,7 +49,7 @@ Je développe des applications web et de bureau, actuellement en Symfony dans le
 <!--START_SECTION:stats-->
 | Contributions (12 mois) | Commits | Pull requests | Plus longue série | Dépôts publics |
 |:--|:--|:--|:--|:--|
-| 186 | 171 | 2 | 7 jours | 18 |
+| 189 | 171 | 5 | 7 jours | 18 |
 
 Langages : JavaScript 48,4 % · CSS 21,5 % · Java 20,8 % · HTML 4,5 % · Rust 1,7 % · Python 1,1 % · Autres 2,0 %
 <!--END_SECTION:stats-->
@@ -57,12 +57,12 @@ Langages : JavaScript 48,4 % · CSS 21,5 % · Java 20,8 % · HTML 4,5 % · Rust 
 #### Activité récente
 
 <!--START_SECTION:activity-->
+- `16 déc.` PR fusionnée sur [EthanDamestoy/SAE5.01-CocoVoit](https://github.com/EthanDamestoy/SAE5.01-CocoVoit) : [#8]()
+- `16 déc.` PR ouverte sur [EthanDamestoy/SAE5.01-CocoVoit](https://github.com/EthanDamestoy/SAE5.01-CocoVoit) : [#8]()
+- `16 déc.` PR fusionnée sur [EthanDamestoy/SAE5.01-CocoVoit](https://github.com/EthanDamestoy/SAE5.01-CocoVoit) : [#7]()
+- `16 déc.` PR ouverte sur [EthanDamestoy/SAE5.01-CocoVoit](https://github.com/EthanDamestoy/SAE5.01-CocoVoit) : [#7]()
+- `16 déc.` PR fusionnée sur [EthanDamestoy/SAE5.01-CocoVoit](https://github.com/EthanDamestoy/SAE5.01-CocoVoit) : [#6]()
 - `15 déc.` PR rouverte sur [EthanDamestoy/SAE5.01-CocoVoit](https://github.com/EthanDamestoy/SAE5.01-CocoVoit) : [#5]()
 - `15 déc.` PR fermée sur [EthanDamestoy/SAE5.01-CocoVoit](https://github.com/EthanDamestoy/SAE5.01-CocoVoit) : [#5]()
 - `15 déc.` PR fusionnée sur [EthanDamestoy/SAE5.01-CocoVoit](https://github.com/EthanDamestoy/SAE5.01-CocoVoit) : [#3]()
-- `15 déc.` PR ouverte sur [EthanDamestoy/SAE5.01-CocoVoit](https://github.com/EthanDamestoy/SAE5.01-CocoVoit) : [#3]()
-- `15 déc.` PR fusionnée sur [EthanDamestoy/SAE5.01-CocoVoit](https://github.com/EthanDamestoy/SAE5.01-CocoVoit) : [#2]()
-- `15 déc.` PR ouverte sur [EthanDamestoy/SAE5.01-CocoVoit](https://github.com/EthanDamestoy/SAE5.01-CocoVoit) : [#2]()
-- `14 déc.` Étoile ajoutée à [EthanDamestoy/SAE5.01-CocoVoit](https://github.com/EthanDamestoy/SAE5.01-CocoVoit)
-- `11 déc.` Version [v0.6.20](https://github.com/NotSayk/Nautila/releases/tag/v0.6.20) publiée sur [NotSayk/Nautila](https://github.com/NotSayk/Nautila)
 <!--END_SECTION:activity-->
