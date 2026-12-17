@@ -57,12 +57,12 @@ Langages : JavaScript 48,4 % · CSS 21,5 % · Java 20,8 % · HTML 4,5 % · Rust 
 #### Activité récente
 
 <!--START_SECTION:activity-->
+- `17 déc.` PR fusionnée sur [EthanDamestoy/SAE5.01-CocoVoit](https://github.com/EthanDamestoy/SAE5.01-CocoVoit) : [#16]()
 - `17 déc.` PR ouverte sur [EthanDamestoy/SAE5.01-CocoVoit](https://github.com/EthanDamestoy/SAE5.01-CocoVoit) : [#16]()
 - `17 déc.` PR fusionnée sur [EthanDamestoy/SAE5.01-CocoVoit](https://github.com/EthanDamestoy/SAE5.01-CocoVoit) : [#14]()
 - `17 déc.` PR ouverte sur [EthanDamestoy/SAE5.01-CocoVoit](https://github.com/EthanDamestoy/SAE5.01-CocoVoit) : [#14]()
 - `17 déc.` PR fusionnée sur [EthanDamestoy/SAE5.01-CocoVoit](https://github.com/EthanDamestoy/SAE5.01-CocoVoit) : [#12]()
+- `17 déc.` 1 push sur [EthanDamestoy/SAE5.01-CocoVoit](https://github.com/EthanDamestoy/SAE5.01-CocoVoit)
 - `17 déc.` PR ouverte sur [EthanDamestoy/SAE5.01-CocoVoit](https://github.com/EthanDamestoy/SAE5.01-CocoVoit) : [#12]()
 - `16 déc.` PR fusionnée sur [EthanDamestoy/SAE5.01-CocoVoit](https://github.com/EthanDamestoy/SAE5.01-CocoVoit) : [#11]()
-- `16 déc.` 3 pushs sur [EthanDamestoy/SAE5.01-CocoVoit](https://github.com/EthanDamestoy/SAE5.01-CocoVoit)
-- `16 déc.` PR fusionnée sur [EthanDamestoy/SAE5.01-CocoVoit](https://github.com/EthanDamestoy/SAE5.01-CocoVoit) : [#9]()
 <!--END_SECTION:activity-->
