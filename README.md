@@ -49,7 +49,7 @@ Je développe des applications web et de bureau, actuellement en Symfony dans le
 <!--START_SECTION:stats-->
 | Contributions (12 mois) | Commits | Pull requests | Plus longue série | Dépôts publics |
 |:--|:--|:--|:--|:--|
-| 199 | 171 | 13 | 7 jours | 18 |
+| 200 | 171 | 14 | 7 jours | 18 |
 
 Langages : JavaScript 48,4 % · CSS 21,5 % · Java 20,8 % · HTML 4,5 % · Rust 1,7 % · Python 1,1 % · Autres 2,0 %
 <!--END_SECTION:stats-->
@@ -57,12 +57,12 @@ Langages : JavaScript 48,4 % · CSS 21,5 % · Java 20,8 % · HTML 4,5 % · Rust 
 #### Activité récente
 
 <!--START_SECTION:activity-->
+- `18 déc.` PR fusionnée sur [EthanDamestoy/SAE5.01-CocoVoit](https://github.com/EthanDamestoy/SAE5.01-CocoVoit) : [#22]()
+- `18 déc.` PR ouverte sur [EthanDamestoy/SAE5.01-CocoVoit](https://github.com/EthanDamestoy/SAE5.01-CocoVoit) : [#22]()
 - `18 déc.` PR fusionnée sur [EthanDamestoy/SAE5.01-CocoVoit](https://github.com/EthanDamestoy/SAE5.01-CocoVoit) : [#19]()
 - `18 déc.` PR ouverte sur [EthanDamestoy/SAE5.01-CocoVoit](https://github.com/EthanDamestoy/SAE5.01-CocoVoit) : [#19]()
 - `18 déc.` PR fusionnée sur [EthanDamestoy/SAE5.01-CocoVoit](https://github.com/EthanDamestoy/SAE5.01-CocoVoit) : [#18]()
 - `18 déc.` PR ouverte sur [EthanDamestoy/SAE5.01-CocoVoit](https://github.com/EthanDamestoy/SAE5.01-CocoVoit) : [#18]()
 - `18 déc.` PR fusionnée sur [EthanDamestoy/SAE5.01-CocoVoit](https://github.com/EthanDamestoy/SAE5.01-CocoVoit) : [#17]()
 - `18 déc.` PR ouverte sur [EthanDamestoy/SAE5.01-CocoVoit](https://github.com/EthanDamestoy/SAE5.01-CocoVoit) : [#17]()
-- `17 déc.` PR fusionnée sur [EthanDamestoy/SAE5.01-CocoVoit](https://github.com/EthanDamestoy/SAE5.01-CocoVoit) : [#16]()
-- `17 déc.` 1 push sur [EthanDamestoy/SAE5.01-CocoVoit](https://github.com/EthanDamestoy/SAE5.01-CocoVoit)
 <!--END_SECTION:activity-->
