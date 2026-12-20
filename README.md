@@ -63,6 +63,6 @@ Langages : JavaScript 48,4 % · CSS 21,5 % · Java 20,8 % · HTML 4,5 % · Rust 
 - `18 déc.` PR ouverte sur [EthanDamestoy/SAE5.01-CocoVoit](https://github.com/EthanDamestoy/SAE5.01-CocoVoit) : [#19]()
 - `18 déc.` PR fusionnée sur [EthanDamestoy/SAE5.01-CocoVoit](https://github.com/EthanDamestoy/SAE5.01-CocoVoit) : [#18]()
 - `18 déc.` PR ouverte sur [EthanDamestoy/SAE5.01-CocoVoit](https://github.com/EthanDamestoy/SAE5.01-CocoVoit) : [#18]()
+- `18 déc.` 1 push sur [EthanDamestoy/SAE5.01-CocoVoit](https://github.com/EthanDamestoy/SAE5.01-CocoVoit)
 - `18 déc.` PR fusionnée sur [EthanDamestoy/SAE5.01-CocoVoit](https://github.com/EthanDamestoy/SAE5.01-CocoVoit) : [#17]()
-- `18 déc.` PR ouverte sur [EthanDamestoy/SAE5.01-CocoVoit](https://github.com/EthanDamestoy/SAE5.01-CocoVoit) : [#17]()
 <!--END_SECTION:activity-->
