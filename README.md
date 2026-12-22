@@ -57,12 +57,12 @@ Langages : JavaScript 48,4 % · CSS 21,5 % · Java 20,8 % · HTML 4,5 % · Rust 
 #### Activité récente
 
 <!--START_SECTION:activity-->
+- `22 déc.` Étoile ajoutée à [openhackai/OpenHack](https://github.com/openhackai/OpenHack)
+- `22 déc.` Étoile ajoutée à [kalil0321/reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer)
 - `18 déc.` PR fusionnée sur [EthanDamestoy/SAE5.01-CocoVoit](https://github.com/EthanDamestoy/SAE5.01-CocoVoit) : [#22]()
 - `18 déc.` PR ouverte sur [EthanDamestoy/SAE5.01-CocoVoit](https://github.com/EthanDamestoy/SAE5.01-CocoVoit) : [#22]()
 - `18 déc.` PR fusionnée sur [EthanDamestoy/SAE5.01-CocoVoit](https://github.com/EthanDamestoy/SAE5.01-CocoVoit) : [#19]()
 - `18 déc.` PR ouverte sur [EthanDamestoy/SAE5.01-CocoVoit](https://github.com/EthanDamestoy/SAE5.01-CocoVoit) : [#19]()
 - `18 déc.` PR fusionnée sur [EthanDamestoy/SAE5.01-CocoVoit](https://github.com/EthanDamestoy/SAE5.01-CocoVoit) : [#18]()
 - `18 déc.` PR ouverte sur [EthanDamestoy/SAE5.01-CocoVoit](https://github.com/EthanDamestoy/SAE5.01-CocoVoit) : [#18]()
-- `18 déc.` 1 push sur [EthanDamestoy/SAE5.01-CocoVoit](https://github.com/EthanDamestoy/SAE5.01-CocoVoit)
-- `18 déc.` PR fusionnée sur [EthanDamestoy/SAE5.01-CocoVoit](https://github.com/EthanDamestoy/SAE5.01-CocoVoit) : [#17]()
 <!--END_SECTION:activity-->
