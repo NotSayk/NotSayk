@@ -57,6 +57,7 @@ Langages : JavaScript 48,4 % · CSS 21,5 % · Java 20,8 % · HTML 4,5 % · Rust 
 #### Activité récente
 
 <!--START_SECTION:activity-->
+- `01 janv.` Étoile ajoutée à [odysseus-dev/odysseus](https://github.com/odysseus-dev/odysseus)
 - `26 déc.` Étoile ajoutée à [Omelnyk55/nac_unchained](https://github.com/Omelnyk55/nac_unchained)
 - `22 déc.` Étoile ajoutée à [torvalds/linux](https://github.com/torvalds/linux)
 - `22 déc.` Étoile ajoutée à [openhackai/OpenHack](https://github.com/openhackai/OpenHack)
@@ -64,5 +65,4 @@ Langages : JavaScript 48,4 % · CSS 21,5 % · Java 20,8 % · HTML 4,5 % · Rust 
 - `18 déc.` PR fusionnée sur [EthanDamestoy/SAE5.01-CocoVoit](https://github.com/EthanDamestoy/SAE5.01-CocoVoit) : [#22]()
 - `18 déc.` PR ouverte sur [EthanDamestoy/SAE5.01-CocoVoit](https://github.com/EthanDamestoy/SAE5.01-CocoVoit) : [#22]()
 - `18 déc.` PR fusionnée sur [EthanDamestoy/SAE5.01-CocoVoit](https://github.com/EthanDamestoy/SAE5.01-CocoVoit) : [#19]()
-- `18 déc.` PR ouverte sur [EthanDamestoy/SAE5.01-CocoVoit](https://github.com/EthanDamestoy/SAE5.01-CocoVoit) : [#19]()
 <!--END_SECTION:activity-->
